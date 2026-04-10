@@ -39,7 +39,16 @@ The Nymeria dataset contains **1,100 sessions** recorded across **236 participan
 
 The dataset is roughly gender-balanced: 120 male and 116 female participants. Ethnicity coverage skews toward Caucasian participants (90), with East Asian (35), South Asian (34), African American (30), and Southeast Asian (30) each representing a meaningful share. Hispanic (10) and Other/Mixed (7) participants make up the remainder. Age ranges from 18 to 50, with the largest groups in the 25–30 (58 participants) and 18–24 (49 participants) brackets.
 
-*[image: Who's in the Study — ethnicity, age group, gender breakdown]*
+
+<img width="400" height="400" alt="Participant_Ethnicity_Distribution" src="https://github.com/user-attachments/assets/23004e07-a4b9-4bef-a5b1-14ef27ad23a4" />
+
+
+<img width="400" height="400" alt="Participant_AgeGroup_Distribution" src="https://github.com/user-attachments/assets/f3b7bc20-2ca4-4ef9-a91a-2e243fcf21e4" />
+
+
+<img width="400" height="400" alt="Participant_Gender_Distribution" src="https://github.com/user-attachments/assets/b42d2429-341c-44bc-8c8d-70c1be065e12" />
+
+
 
 **Activities**
 
