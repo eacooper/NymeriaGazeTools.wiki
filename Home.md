@@ -81,6 +81,14 @@ Cooking (S7) has the most coverage with 154 sessions, followed by Simon Says (S1
 
 *[image: Who's Doing What — recording volume by ethnicity, gender, age group, gaze type]*
 
+<img width="732" height="484" alt="RecordingVolume_ethnicityxscript" src="https://github.com/user-attachments/assets/d40cff90-feb3-45dd-acd3-48ffc1a02249" />
+<img width="672" height="464" alt="RecordingVolume_agexscript" src="https://github.com/user-attachments/assets/c920f9c9-d6d6-4fd2-9001-1c198e1175ba" />
+<img width="432" height="492" alt="RecordingVolume_genderxscript" src="https://github.com/user-attachments/assets/39de7b23-b686-447b-baab-604a8fe96ce7" />
+<img width="478" height="512" alt="RecordingVolume_gazeTypexscript" src="https://github.com/user-attachments/assets/b664c3e8-11a3-46ab-a3da-b9d5579cb52b" />
+<img width="1076" height="747" alt="RecordingsPerParticipant_Histogram" src="https://github.com/user-attachments/assets/68247c07-27e6-498e-9582-71373fb151a3" />
+
+
+
 **Gaze calibration**
 
 969 sessions use personalized eye gaze (calibrated to the individual), while 131 use general gaze. This toolkit loads personalized gaze data if available, otherwise falls back to general.
